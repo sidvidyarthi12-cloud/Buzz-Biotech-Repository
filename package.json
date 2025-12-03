@@ -1,0 +1,40 @@
+{
+  "name": "medtodo-app",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "functions"
+  ],
+  "scripts": {
+    "clean": "shx rm -rf dist",
+    "build": "vite build",
+    "start": "npm run build && npm run build -w functions && firebase emulators:start",
+    "dev": "vite",
+    "deploy": "echo '❌ ERROR: Use deploy:exp or deploy:live instead' && exit 1",
+    "deploy:exp": "BRANCH=$(git branch --show-current) && if [ \"$BRANCH\" != \"experimental\" ]; then echo \"❌ ERROR: Must be on experimental branch to deploy to dev. Current branch: $BRANCH\" && exit 1; fi && npm run build && firebase use dev && firebase deploy --only hosting",
+    "deploy:live": "BRANCH=$(git branch --show-current) && if [ \"$BRANCH\" != \"main\" ]; then echo \"❌ ERROR: Must be on main branch to deploy to live. Current branch: $BRANCH\" && exit 1; fi && echo '⚠️  DEPLOYING TO LIVE PRODUCTION!' && npm run build && firebase use buzz-app-real && firebase deploy --only hosting"
+  },
+  "dependencies": {
+    "date-fns-tz": "^3.2.0",
+    "firebase": "^12.5.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.24.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.16",
+    "@tailwindcss/vite": "latest",
+    "@types/node": "^20.14.9",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "autoprefixer": "^10.4.19",
+    "firebase-tools": "^13.13.2",
+    "postcss": "^8.4.38",
+    "shx": "^0.3.4",
+    "tailwindcss": "latest",
+    "typescript": "^5.4.5",
+    "vite": "^5.3.1"
+  }
+}

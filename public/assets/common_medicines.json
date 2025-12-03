@@ -1,0 +1,196 @@
+{
+  "version": 2,
+  "source": "starter_generic_brand_variants_simple_first_cleaned",
+  "items": [
+    { "id": "acetaminophen", "name": "Acetaminophen", "synonyms": ["Paracetamol", "APAP"], "tier": "root", "rank": 1 },
+    { "id": "tylenol", "name": "Tylenol", "alias_of": "acetaminophen", "synonyms": [], "tier": "brand", "rank": 0 },
+
+    { "id": "ibuprofen", "name": "Ibuprofen", "synonyms": [], "tier": "root", "rank": 1 },
+    { "id": "advil", "name": "Advil", "alias_of": "ibuprofen", "tier": "brand", "rank": 0 },
+    { "id": "motrin", "name": "Motrin", "alias_of": "ibuprofen", "tier": "brand", "rank": 0 },
+
+    { "id": "naproxen", "name": "Naproxen", "synonyms": ["Naproxen sodium"], "tier": "root", "rank": 1 },
+    { "id": "aleve", "name": "Aleve", "alias_of": "naproxen", "tier": "brand", "rank": 0 },
+
+    { "id": "aspirin", "name": "Aspirin", "synonyms": ["ASA"], "tier": "root", "rank": 1 },
+    { "id": "bayer-aspirin", "name": "Bayer Aspirin", "alias_of": "aspirin", "tier": "brand", "rank": 0 },
+
+    { "id": "insulin", "name": "Insulin", "synonyms": ["Insuline"], "tier": "root", "rank": 0 },
+    { "id": "insulin-glargine", "name": "Insulin Glargine", "synonyms": [], "tier": "variant", "rank": 2 },
+    { "id": "lantus", "name": "Lantus", "alias_of": "insulin-glargine", "tier": "brand", "rank": 1 },
+    { "id": "basaglar", "name": "Basaglar", "alias_of": "insulin-glargine", "tier": "brand", "rank": 1 },
+    { "id": "toujeo", "name": "Toujeo", "alias_of": "insulin-glargine", "tier": "brand", "rank": 1 },
+    { "id": "insulin-lispro", "name": "Insulin Lispro", "tier": "variant", "rank": 2 },
+    { "id": "humalog", "name": "Humalog", "alias_of": "insulin-lispro", "tier": "brand", "rank": 1 },
+    { "id": "admelog", "name": "Admelog", "alias_of": "insulin-lispro", "tier": "brand", "rank": 1 },
+    { "id": "insulin-aspart", "name": "Insulin Aspart", "tier": "variant", "rank": 2 },
+    { "id": "novolog", "name": "Novolog", "alias_of": "insulin-aspart", "tier": "brand", "rank": 1 },
+    { "id": "insulin-detemir", "name": "Insulin Detemir", "tier": "variant", "rank": 2 },
+    { "id": "levemir", "name": "Levemir", "alias_of": "insulin-detemir", "tier": "brand", "rank": 1 },
+    { "id": "insulin-degludec", "name": "Insulin Degludec", "tier": "variant", "rank": 2 },
+    { "id": "tresiba", "name": "Tresiba", "alias_of": "insulin-degludec", "tier": "brand", "rank": 1 },
+
+    { "id": "metformin", "name": "Metformin", "synonyms": [], "tier": "root", "rank": 0 },
+    { "id": "glucophage", "name": "Glucophage", "alias_of": "metformin", "tier": "brand", "rank": 1 },
+
+    { "id": "lisinopril", "name": "Lisinopril", "tier": "root", "rank": 0 },
+    { "id": "zestril", "name": "Zestril", "alias_of": "lisinopril", "tier": "brand", "rank": 1 },
+    { "id": "prinivil", "name": "Prinivil", "alias_of": "lisinopril", "tier": "brand", "rank": 1 },
+
+    { "id": "losartan", "name": "Losartan", "tier": "root", "rank": 0 },
+    { "id": "cozaar", "name": "Cozaar", "alias_of": "losartan", "tier": "brand", "rank": 1 },
+
+    { "id": "amlodipine", "name": "Amlodipine", "tier": "root", "rank": 0 },
+    { "id": "norvasc", "name": "Norvasc", "alias_of": "amlodipine", "tier": "brand", "rank": 1 },
+
+    { "id": "hydrochlorothiazide", "name": "Hydrochlorothiazide", "synonyms": ["HCTZ"], "tier": "root", "rank": 0 },
+
+    { "id": "metoprolol", "name": "Metoprolol", "synonyms": ["Metoprolol tartrate", "Metoprolol succinate"], "tier": "root", "rank": 0 },
+    { "id": "lopressor", "name": "Lopressor", "alias_of": "metoprolol", "tier": "brand", "rank": 1 },
+    { "id": "toprol-xl", "name": "Toprol XL", "alias_of": "metoprolol", "tier": "brand", "rank": 1 },
+
+    { "id": "atorvastatin", "name": "Atorvastatin", "tier": "root", "rank": 0 },
+    { "id": "lipitor", "name": "Lipitor", "alias_of": "atorvastatin", "tier": "brand", "rank": 1 },
+
+    { "id": "simvastatin", "name": "Simvastatin", "tier": "root", "rank": 0 },
+    { "id": "zocor", "name": "Zocor", "alias_of": "simvastatin", "tier": "brand", "rank": 1 },
+
+    { "id": "rosuvastatin", "name": "Rosuvastatin", "tier": "root", "rank": 0 },
+    { "id": "crestor", "name": "Crestor", "alias_of": "rosuvastatin", "tier": "brand", "rank": 1 },
+
+    { "id": "omeprazole", "name": "Omeprazole", "tier": "root", "rank": 0 },
+    { "id": "prilosec", "name": "Prilosec", "alias_of": "omeprazole", "tier": "brand", "rank": 1 },
+
+    { "id": "pantoprazole", "name": "Pantoprazole", "tier": "root", "rank": 0 },
+    { "id": "protonix", "name": "Protonix", "alias_of": "pantoprazole", "tier": "brand", "rank": 1 },
+
+    { "id": "esomeprazole", "name": "Esomeprazole", "tier": "root", "rank": 0 },
+    { "id": "nexium", "name": "Nexium", "alias_of": "esomeprazole", "tier": "brand", "rank": 1 },
+
+    { "id": "famotidine", "name": "Famotidine", "tier": "root", "rank": 0 },
+    { "id": "pepcid", "name": "Pepcid", "alias_of": "famotidine", "tier": "brand", "rank": 1 },
+
+    { "id": "levothyroxine", "name": "Levothyroxine", "tier": "root", "rank": 0 },
+    { "id": "synthroid", "name": "Synthroid", "alias_of": "levothyroxine", "tier": "brand", "rank": 1 },
+
+    { "id": "albuterol", "name": "Albuterol", "synonyms": ["Salbutamol"], "tier": "root", "rank": 0 },
+    { "id": "ventolin", "name": "Ventolin", "alias_of": "albuterol", "tier": "brand", "rank": 1 },
+    { "id": "proair", "name": "ProAir", "alias_of": "albuterol", "tier": "brand", "rank": 1 },
+
+    { "id": "fluticasone", "name": "Fluticasone", "synonyms": ["Nasal", "Fluticasone nasal"], "tier": "root", "rank": 0 },
+    { "id": "flonase", "name": "Flonase", "alias_of": "fluticasone", "tier": "brand", "rank": 1 },
+
+    { "id": "montelukast", "name": "Montelukast", "tier": "root", "rank": 0 },
+    { "id": "singulair", "name": "Singulair", "alias_of": "montelukast", "tier": "brand", "rank": 1 },
+
+    { "id": "loratadine", "name": "Loratadine", "tier": "root", "rank": 0 },
+    { "id": "claritin", "name": "Claritin", "alias_of": "loratadine", "tier": "brand", "rank": 1 },
+
+    { "id": "cetirizine", "name": "Cetirizine", "tier": "root", "rank": 0 },
+    { "id": "zyrtec", "name": "Zyrtec", "alias_of": "cetirizine", "tier": "brand", "rank": 1 },
+
+    { "id": "fexofenadine", "name": "Fexofenadine", "tier": "root", "rank": 0 },
+    { "id": "allegra", "name": "Allegra", "alias_of": "fexofenadine", "tier": "brand", "rank": 1 },
+
+    { "id": "prednisone", "name": "Prednisone", "tier": "root", "rank": 0 },
+
+    { "id": "azithromycin", "name": "Azithromycin", "tier": "root", "rank": 0 },
+    { "id": "zithromax", "name": "Zithromax Z-Pak", "alias_of": "azithromycin", "synonyms": ["Z-Pak"], "tier": "brand", "rank": 1 },
+
+    { "id": "amoxicillin", "name": "Amoxicillin", "tier": "root", "rank": 0 },
+    { "id": "amoxicillin-clavulanate", "name": "Amoxicillin-Clavulanate", "tier": "variant", "rank": 1 },
+    { "id": "augmentin", "name": "Augmentin", "alias_of": "amoxicillin-clavulanate", "tier": "brand", "rank": 0 },
+
+    { "id": "cephalexin", "name": "Cephalexin", "tier": "root", "rank": 0 },
+    { "id": "keflex", "name": "Keflex", "alias_of": "cephalexin", "tier": "brand", "rank": 1 },
+
+    { "id": "doxycycline", "name": "Doxycycline", "tier": "root", "rank": 0 },
+
+    { "id": "tmp-smx", "name": "Sulfamethoxazole-Trimethoprim", "synonyms": ["TMP-SMX"], "tier": "root", "rank": 0 },
+    { "id": "bactrim", "name": "Bactrim", "alias_of": "tmp-smx", "tier": "brand", "rank": 1 },
+    { "id": "septra", "name": "Septra", "alias_of": "tmp-smx", "tier": "brand", "rank": 1 },
+
+    { "id": "gabapentin", "name": "Gabapentin", "tier": "root", "rank": 0 },
+    { "id": "neurontin", "name": "Neurontin", "alias_of": "gabapentin", "tier": "brand", "rank": 1 },
+
+    { "id": "sertraline", "name": "Sertraline", "tier": "root", "rank": 0 },
+    { "id": "zoloft", "name": "Zoloft", "alias_of": "sertraline", "tier": "brand", "rank": 1 },
+
+    { "id": "fluoxetine", "name": "Fluoxetine", "tier": "root", "rank": 0 },
+    { "id": "prozac", "name": "Prozac", "alias_of": "fluoxetine", "tier": "brand", "rank": 1 },
+
+    { "id": "escitalopram", "name": "Escitalopram", "tier": "root", "rank": 0 },
+    { "id": "lexapro", "name": "Lexapro", "alias_of": "escitalopram", "tier": "brand", "rank": 1 },
+
+    { "id": "citalopram", "name": "Citalopram", "tier": "root", "rank": 0 },
+    { "id": "celexa", "name": "Celexa", "alias_of": "citalopram", "tier": "brand", "rank": 1 },
+
+    { "id": "venlafaxine", "name": "Venlafaxine", "tier": "root", "rank": 0 },
+    { "id": "effexor", "name": "Effexor", "alias_of": "venlafaxine", "tier": "brand", "rank": 1 },
+
+    { "id": "bupropion", "name": "Bupropion", "tier": "root", "rank": 0 },
+    { "id": "wellbutrin", "name": "Wellbutrin", "alias_of": "bupropion", "tier": "brand", "rank": 1 },
+
+    { "id": "duloxetine", "name": "Duloxetine", "tier": "root", "rank": 0 },
+    { "id": "cymbalta", "name": "Cymbalta", "alias_of": "duloxetine", "tier": "brand", "rank": 1 },
+
+    { "id": "trazodone", "name": "Trazodone", "tier": "root", "rank": 0 },
+
+    { "id": "clopidogrel", "name": "Clopidogrel", "tier": "root", "rank": 0 },
+    { "id": "plavix", "name": "Plavix", "alias_of": "clopidogrel", "tier": "brand", "rank": 1 },
+
+    { "id": "warfarin", "name": "Warfarin", "tier": "root", "rank": 0 },
+    { "id": "coumadin", "name": "Coumadin", "alias_of": "warfarin", "tier": "brand", "rank": 1 },
+
+    { "id": "apixaban", "name": "Apixaban", "tier": "root", "rank": 0 },
+    { "id": "eliquis", "name": "Eliquis", "alias_of": "apixaban", "tier": "brand", "rank": 1 },
+
+    { "id": "rivaroxaban", "name": "Rivaroxaban", "tier": "root", "rank": 0 },
+    { "id": "xarelto", "name": "Xarelto", "alias_of": "rivaroxaban", "tier": "brand", "rank": 1 },
+
+    { "id": "dabigatran", "name": "Dabigatran", "tier": "root", "rank": 0 },
+    { "id": "pradaxa", "name": "Pradaxa", "alias_of": "dabigatran", "tier": "brand", "rank": 1 },
+
+    { "id": "ferrous-sulfate", "name": "Ferrous Sulfate", "synonyms": ["Iron"], "tier": "root", "rank": 0 },
+    { "id": "vitamin-c", "name": "Vitamin C", "synonyms": ["Ascorbic Acid"], "tier": "root", "rank": 0 },
+    { "id": "vitamin-d3", "name": "Vitamin D3", "synonyms": ["Cholecalciferol"], "tier": "root", "rank": 0 },
+    { "id": "vitamin-b12", "name": "Vitamin B12", "synonyms": ["Cyanocobalamin"], "tier": "root", "rank": 0 },
+    { "id": "folic-acid", "name": "Folic Acid", "tier": "root", "rank": 0 },
+    { "id": "multivitamin", "name": "Multivitamin", "tier": "root", "rank": 0 },
+    { "id": "calcium-carbonate", "name": "Calcium Carbonate", "synonyms": ["Tums"], "tier": "root", "rank": 0 },
+    { "id": "magnesium-oxide", "name": "Magnesium Oxide", "tier": "root", "rank": 0 },
+    { "id": "potassium-chloride", "name": "Potassium Chloride", "tier": "root", "rank": 0 },
+    { "id": "zinc-gluconate", "name": "Zinc Gluconate", "tier": "root", "rank": 0 },
+    { "id": "fish-oil", "name": "Fish Oil", "synonyms": ["Omega-3"], "tier": "root", "rank": 0 },
+    { "id": "melatonin", "name": "Melatonin", "tier": "root", "rank": 0 },
+    { "id": "turmeric", "name": "Turmeric", "synonyms": ["Curcumin"], "tier": "root", "rank": 0 },
+    { "id": "coq10", "name": "CoQ10", "synonyms": ["Ubiquinone"], "tier": "root", "rank": 0 },
+    { "id": "biotin", "name": "Biotin", "tier": "root", "rank": 0 },
+    { "id": "collagen", "name": "Collagen", "tier": "root", "rank": 0 },
+    { "id": "probiotic", "name": "Probiotic", "synonyms": ["Lactobacillus", "Bifidobacterium"], "tier": "root", "rank": 0 },
+    { "id": "electrolyte-powder", "name": "Electrolyte Powder", "synonyms": ["ORS", "Oral Rehydration Salts"], "tier": "root", "rank": 0 },
+    { "id": "psyllium", "name": "Psyllium Husk", "synonyms": ["Fiber", "Metamucil"], "tier": "root", "rank": 0 },
+    { "id": "glucosamine-chondroitin", "name": "Glucosamine-Chondroitin", "tier": "root", "rank": 0 },
+
+    { "id": "tamsulosin", "name": "Tamsulosin", "tier": "root", "rank": 0 },
+    { "id": "flomax", "name": "Flomax", "alias_of": "tamsulosin", "tier": "brand", "rank": 1 },
+
+    { "id": "finasteride", "name": "Finasteride", "tier": "root", "rank": 0 },
+    { "id": "proscar", "name": "Proscar", "alias_of": "finasteride", "tier": "brand", "rank": 1 },
+
+    { "id": "oxybutynin", "name": "Oxybutynin", "tier": "root", "rank": 0 },
+    { "id": "ditropan", "name": "Ditropan", "alias_of": "oxybutynin", "tier": "brand", "rank": 1 },
+
+    { "id": "metronidazole", "name": "Metronidazole", "tier": "root", "rank": 0 },
+    { "id": "flagyl", "name": "Flagyl", "alias_of": "metronidazole", "tier": "brand", "rank": 1 },
+
+    { "id": "valacyclovir", "name": "Valacyclovir", "tier": "root", "rank": 0 },
+    { "id": "valtrex", "name": "Valtrex", "alias_of": "valacyclovir", "tier": "brand", "rank": 1 },
+
+    { "id": "acyclovir", "name": "Acyclovir", "tier": "root", "rank": 0 },
+    { "id": "zovirax", "name": "Zovirax", "alias_of": "acyclovir", "tier": "brand", "rank": 1 },
+
+    { "id": "oseltamivir", "name": "Oseltamivir", "tier": "root", "rank": 0 },
+    { "id": "tamiflu", "name": "Tamiflu", "alias_of": "oseltamivir", "tier": "brand", "rank": 1 }
+  ]
+}

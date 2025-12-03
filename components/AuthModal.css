@@ -1,0 +1,105 @@
+
+.auth-modal-overlay {
+  background-color: rgba(0, 0, 0, 0.4);
+  /* Ensure the overlay sits above emulator banners and other fixed bars */
+  z-index: 99999;
+}
+
+.auth-modal {
+  position: relative;
+  background-color: #FFFCF6;
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.dark .auth-modal {
+  background-color: #0B0F14;
+}
+
+.auth-modal-close-button {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  color: #5F6B76;
+}
+
+.auth-modal-tab-switcher {
+  display: flex;
+  width: 100%;
+  margin-bottom: 1.5rem;
+}
+
+.auth-modal-tab {
+  flex: 1;
+  padding: 0.75rem;
+  border: 1px solid #E4DECF;
+  background-color: transparent;
+  color: #5F6B76;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.auth-modal-tab:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+.dark .auth-modal-tab {
+  border-color: #5F6B76;
+}
+
+.dark .auth-modal-tab:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.auth-modal-tab.active {
+  background-color: #2F3A4A;
+  color: white;
+  border-color: #2F3A4A;
+}
+
+.auth-modal-input-label {
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.auth-modal-input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  border: 1px solid #E4DECF;
+  background-color: white;
+  box-sizing: border-box;
+  font-size: 16px; /* Prevents zoom on iOS */
+}
+
+.dark .auth-modal-input {
+  background-color: #1E293B;
+  border-color: #5F6B76;
+}
+
+.auth-modal-button {
+  width: 100%;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  background-color: #2F3A4A;
+  color: white;
+  font-weight: 600;
+}
+
+.auth-modal-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-top: 1.5rem;
+  font-size: 0.875rem;
+}
+
+.auth-modal-link {
+  color: #2A5DB0;
+  text-decoration: underline;
+  cursor: pointer;
+}

@@ -1,0 +1,395 @@
+/* Import custom properties and layout system first */
+@import "./src/styles/custom-properties.css";
+@import "./src/styles/layout.css";
+
+/* Use Tailwind's directives so the PostCSS plugin reads tailwind.config.js
+	and generates utilities (including project custom colors). */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Fallback custom color utilities using the CSS variables already defined
+	in src/styles/custom-properties.css. These ensure the color utility
+	classes exist even if Tailwind didn't emit them. */
+.bg-primary{background-color:var(--color-primary)}
+.bg-primary-dark{background-color:var(--color-primary-dark)}
+.bg-secondary{background-color:var(--color-secondary)}
+.bg-secondary-dark{background-color:var(--color-secondary-dark)}
+.bg-danger{background-color:var(--color-danger)}
+.bg-danger-dark{background-color:var(--color-danger-dark)}
+.bg-accent-blue{background-color:var(--color-accent-blue)}
+.bg-accent-gold{background-color:var(--color-accent-gold)}
+.bg-surface-1{background-color:var(--color-surface-1)}
+.bg-background{background-color:var(--color-background)}
+.text-accent-gold{color:var(--color-accent-gold)}
+.text-foreground{color:var(--color-foreground)}
+.text-text-primary{color:var(--color-text-primary)}
+.text-text-muted{color:var(--color-text-muted)}
+.border-border-hairline{border-color:var(--color-border-hairline)}
+
+/* Base typography and accessibility */
+:root{--base-font-size:16px}
+
+/* Prevent zoom on mobile devices when focusing inputs */
+input, textarea, select {
+  font-size: 16px !important;
+}
+
+html{
+  font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;
+  -webkit-font-smoothing:antialiased;
+  line-height:1.5;
+  scroll-padding-bottom: var(--content-bottom-padding);
+  overflow-x: hidden;
+}
+body{
+  background-color:var(--color-background);
+  color:var(--color-foreground);
+  font-size:var(--base-font-size);
+  padding-bottom: var(--content-bottom-padding);
+  min-height: 100vh;
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-y: contain;
+}
+#root {
+  min-height: 100vh;
+}
+.large-text html, :root.large-text { --base-font-size:20px }
+/* Links */
+a {
+  color: var(--color-accent-blue);
+  text-decoration: none;
+  transition: var(--transition-colors);
+}
+a:hover { text-decoration: underline; }
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  padding: 1rem;
+  border-radius: var(--radius-card);
+  transition: var(--transition-colors);
+}
+.nav-link:hover {
+  text-decoration: none;
+  background-color: color-mix(in srgb, var(--color-foreground) 4%, transparent);
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  transition: var(--transition-all);
+  gap: 0.5rem;
+  position: relative;
+  overflow: hidden;
+}
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+.btn-primary {
+  background-color: var(--color-primary-action);
+  color: var(--color-surface-1);
+  border: 1px solid transparent;
+}
+.btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
+  background-color: color-mix(in srgb, var(--color-primary-action) 90%, black);
+}
+.btn-success {
+  background-color: var(--color-success);
+  color: var(--color-surface-1);
+}
+.btn-success:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
+  background-color: color-mix(in srgb, var(--color-success) 90%, black);
+}
+.btn-danger {
+  background-color: var(--color-danger);
+  color: var(--color-surface-1);
+}
+.btn-danger:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
+  background-color: color-mix(in srgb, var(--color-danger) 90%, black);
+}
+.btn-ghost {
+  background: transparent;
+  border: 1px solid var(--color-accent-gold);
+  color: var(--color-accent-gold);
+}
+.btn-ghost:hover {
+  background: color-mix(in srgb, var(--color-accent-gold) 8%, transparent);
+  transform: translateY(-1px);
+}
+
+/* Bottom navigation (mobile) */
+.bottom-nav {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: var(--bottom-nav-height);
+  background: var(--color-surface-1);
+  border-top: 1px solid var(--color-border-hairline);
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 0 8px;
+  box-shadow: var(--shadow-nav);
+  z-index: 1000;
+}
+.bottom-nav .item {
+  flex: 1;
+  text-align: center;
+  color: var(--color-text-muted);
+  font-size: 0.75rem;
+  transition: var(--transition-colors);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+.bottom-nav .item.active {
+  color: var(--color-accent-gold);
+}
+.bottom-nav .item svg {
+  width: 24px;
+  height: 24px;
+  transition: var(--transition-colors);
+}
+.bottom-nav .item.active svg {
+  color: var(--color-accent-gold);
+}
+
+/* Cards */
+.card {
+  background: var(--color-surface-1);
+  border-radius: var(--radius-card);
+  padding: 1rem;
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--color-border-hairline);
+  transition: var(--transition-all);
+}
+.card:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-1px);
+}
+
+.medicine-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  border-top: 2px solid var(--color-accent-gold);
+  position: relative;
+  border-radius: var(--radius-card);
+  padding: 1rem;
+  background: var(--color-surface-1);
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition-all);
+}
+.medicine-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-1px);
+}
+.medicine-card .color-bar {
+  width: 6px;
+  border-radius: var(--radius-sm);
+  height: 100%;
+  margin-right: 0.5rem;
+}
+
+/* Inputs and forms */
+.input {
+  background: var(--color-surface-2);
+  border: 1px solid var(--color-border-hairline);
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-sm);
+  color: var(--color-foreground);
+  transition: var(--transition-all);
+  width: 100%;
+}
+.input:hover {
+  border-color: color-mix(in srgb, var(--color-accent-blue) 50%, var(--color-border-hairline));
+}
+.input:focus {
+  outline: none;
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--color-accent-blue) 16%, transparent);
+  border-color: var(--color-accent-blue);
+}
+.label {
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+  margin-bottom: 0.5rem;
+  display: block;
+}
+.error {
+  color: var(--color-danger);
+  font-size: 0.875rem;
+  margin-top: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+/* Modal */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+.modal {
+  background: var(--color-surface-1);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  max-width: 520px;
+  width: 92%;
+  box-shadow: var(--shadow-lg);
+  border: 1px solid var(--color-border-hairline);
+  animation: modal-in 0.2s ease-out;
+}
+.modal .header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--color-border-hairline);
+  padding-bottom: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+@keyframes modal-in {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Snackbar */
+.snackbar {
+  position: fixed;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: calc(var(--bottom-nav-height) + 1.5rem);
+  background: var(--color-primary-action);
+  color: var(--color-surface-1);
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  z-index: 1200;
+  animation: snackbar-in 0.2s ease-out;
+}
+.snackbar .action {
+  color: var(--color-accent-gold);
+  font-weight: 700;
+  margin-left: 1rem;
+  transition: var(--transition-colors);
+}
+.snackbar .action:hover {
+  color: color-mix(in srgb, var(--color-accent-gold) 80%, white);
+}
+
+@keyframes snackbar-in {
+  from {
+    transform: translate(-50%, 1rem);
+    opacity: 0;
+  }
+  to {
+    transform: translate(-50%, 0);
+    opacity: 1;
+  }
+}
+
+/* Spinner */
+.spinner {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 4px solid color-mix(in srgb, var(--color-primary-action) 22%, transparent);
+  border-top-color: transparent;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Banner */
+.banner {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  text-align: center;
+  color: var(--color-surface-1);
+  background: var(--color-primary-action);
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1100;
+  animation: banner-in 0.3s ease-out;
+}
+
+@keyframes banner-in {
+  from {
+    transform: translateY(-100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  gap: 1rem;
+  border-bottom: 1px solid var(--color-border-hairline);
+  margin-bottom: 1rem;
+}
+.tabs .tab {
+  padding: 0.75rem 0.5rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  transition: var(--transition-colors);
+  position: relative;
+}
+.tabs .tab::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--color-accent-gold);
+  transform: scaleX(0);
+  transition: transform 0.2s ease-in-out;
+}
+.tabs .tab.active {
+  color: var(--color-foreground);
+}
+.tabs .tab.active::after {
+  transform: scaleX(1);
+}
+
+/* Responsive tweaks */
+@media (min-width:768px){
+	.bottom-nav{height:72px}
+	h1{font-size:2.25rem}
+}

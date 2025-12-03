@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+dist/
+build/
+
+# Environment variables (SENSITIVE!)
+.env
+.env.local
+.env.production
+.env.*
+
+# Firebase config (SENSITIVE!)
+firebaseConfig.ts
+firebase-adminsdk-*.json
+auth-config.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
